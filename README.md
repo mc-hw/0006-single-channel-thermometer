@@ -2,7 +2,7 @@
 
 ## Description
 
-A thermometer reading a temperature from a single sensor.
+A 7-seg LED thermometer reading a temperature from a single sensor.
 This project is a copy of [NE045](./NE045.pdf) re-designed in Surface Mounted Technology.
 
 <img src="images/schematic.png" alt="Schematic" style="width:600px;"/>
