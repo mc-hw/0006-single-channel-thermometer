@@ -1,12 +1,11 @@
-# {{Project name}} (0000)
+# Single-channel thermometer (0006)
 
 ## Description
 
-Few words describing what this project is doing.
+A 7-seg LED thermometer reading a temperature from a single sensor.
+This project is a copy of [NE045](./NE045.pdf) re-designed in Surface Mounted Technology.
 
 <img src="images/schematic.png" alt="Schematic" style="width:600px;"/>
-
-Few sentences describing how this project works.
 
 ## Assembly
 
